@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Quiz</h2>
+<form method="post">
+  {% for q, ans in questions.items() %}
+    <p><b>{{q}}</b></p>
+    <input type="text" name="{{q}}" class="form-control mb-2" required>
+  {% endfor %}
+  <button class="btn btn-primary">Submit</button>
+</form>
+{% endblock %}
